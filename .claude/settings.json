@@ -1,0 +1,8 @@
+{
+  "remoteControl": {
+    "sessionNamePrefix": "NIGHTMAER909",
+    "spawn": "same-dir",
+    "capacity": 32,
+    "sandbox": false
+  }
+}
